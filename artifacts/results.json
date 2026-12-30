@@ -1,0 +1,520 @@
+{
+  "summary": {
+    "documents": 15,
+    "questions": 9,
+    "model": "google/flan-t5-small",
+    "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+    "metrics": {
+      "Closed book": {
+        "exact_match": 0,
+        "rouge_l_f1": 0.09259259259259259,
+        "gold_source_hit_rate": null,
+        "answer_span_support_rate": null
+      },
+      "BM25 top 1": {
+        "exact_match": 1,
+        "rouge_l_f1": 1.0,
+        "gold_source_hit_rate": 1,
+        "answer_span_support_rate": 1
+      },
+      "BM25 top 3": {
+        "exact_match": 0.8888888888888888,
+        "rouge_l_f1": 0.8888888888888888,
+        "gold_source_hit_rate": 1,
+        "answer_span_support_rate": 0.8888888888888888
+      },
+      "Dense top 3": {
+        "exact_match": 0.8888888888888888,
+        "rouge_l_f1": 0.8888888888888888,
+        "gold_source_hit_rate": 1,
+        "answer_span_support_rate": 0.8888888888888888
+      }
+    }
+  },
+  "per_question": [
+    {
+      "question": "What is the cabinet code for replacement locker keys?",
+      "answer": "Cedar 47",
+      "source": "keys",
+      "variants": {
+        "Closed book": {
+          "answer": "st.",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "Cedar 47",
+          "retrieved_ids": [
+            "keys"
+          ],
+          "answer_span_source_ids": [
+            "keys"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "Cedar 47",
+          "retrieved_ids": [
+            "keys",
+            "pump",
+            "lockers"
+          ],
+          "answer_span_source_ids": [
+            "keys"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "Cedar 47",
+          "retrieved_ids": [
+            "keys",
+            "lockers",
+            "pump"
+          ],
+          "answer_span_source_ids": [
+            "keys"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "What is the outgoing parcel collection cutoff?",
+      "answer": "4:20 PM",
+      "source": "courier",
+      "variants": {
+        "Closed book": {
+          "answer": "a slack",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "4:20 PM",
+          "retrieved_ids": [
+            "courier"
+          ],
+          "answer_span_source_ids": [
+            "courier"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "[courier-return]",
+          "retrieved_ids": [
+            "courier",
+            "keys",
+            "courier-return"
+          ],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "[3].",
+          "retrieved_ids": [
+            "courier",
+            "courier-return",
+            "lift"
+          ],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "What is the freight elevator maximum weight?",
+      "answer": "760 kilograms",
+      "source": "lift",
+      "variants": {
+        "Closed book": {
+          "answer": "230 lb",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "760 kilograms",
+          "retrieved_ids": [
+            "lift"
+          ],
+          "answer_span_source_ids": [
+            "lift"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "760 kilograms",
+          "retrieved_ids": [
+            "lift"
+          ],
+          "answer_span_source_ids": [
+            "lift"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "760 kilograms",
+          "retrieved_ids": [
+            "lift",
+            "air",
+            "courier"
+          ],
+          "answer_span_source_ids": [
+            "lift"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "Which gasket model replaces the intake pump seal?",
+      "answer": "Riva 32",
+      "source": "pump",
+      "variants": {
+        "Closed book": {
+          "answer": "a sleeveless gasket",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "Riva 32",
+          "retrieved_ids": [
+            "pump"
+          ],
+          "answer_span_source_ids": [
+            "pump"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "Riva 32",
+          "retrieved_ids": [
+            "pump",
+            "garden-pump",
+            "air"
+          ],
+          "answer_span_source_ids": [
+            "pump"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "Riva 32",
+          "retrieved_ids": [
+            "pump",
+            "garden-pump",
+            "keys"
+          ],
+          "answer_span_source_ids": [
+            "pump"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "How long are completed workshop sign-in sheets kept?",
+      "answer": "18 months",
+      "source": "archive",
+      "variants": {
+        "Closed book": {
+          "answer": "a few days",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "18 months",
+          "retrieved_ids": [
+            "archive"
+          ],
+          "answer_span_source_ids": [
+            "archive"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "18 months",
+          "retrieved_ids": [
+            "archive",
+            "radios",
+            "archive-audio"
+          ],
+          "answer_span_source_ids": [
+            "archive"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "18 months",
+          "retrieved_ids": [
+            "archive",
+            "archive-audio",
+            "radios"
+          ],
+          "answer_span_source_ids": [
+            "archive"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "What is the reservation limit for the electronics bench?",
+      "answer": "90 minutes",
+      "source": "bench",
+      "variants": {
+        "Closed book": {
+          "answer": "a maximum of a maximum of a maximum of a maximum of a maximum of a maximum of a maximum of",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "90 minutes",
+          "retrieved_ids": [
+            "bench"
+          ],
+          "answer_span_source_ids": [
+            "bench"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "90 minutes",
+          "retrieved_ids": [
+            "bench",
+            "bench-wood"
+          ],
+          "answer_span_source_ids": [
+            "bench"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "90 minutes",
+          "retrieved_ids": [
+            "bench",
+            "bench-wood",
+            "lift"
+          ],
+          "answer_span_source_ids": [
+            "bench"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "What time does the rooftop garden open on weekends?",
+      "answer": "7:40 AM",
+      "source": "garden",
+      "variants": {
+        "Closed book": {
+          "answer": "7:00 pm",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.3333333333333333,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "7:40 AM",
+          "retrieved_ids": [
+            "garden"
+          ],
+          "answer_span_source_ids": [
+            "garden"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "7:40 AM",
+          "retrieved_ids": [
+            "garden",
+            "garden-pump",
+            "keys"
+          ],
+          "answer_span_source_ids": [
+            "garden"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "7:40 AM",
+          "retrieved_ids": [
+            "garden",
+            "garden-pump",
+            "lockers"
+          ],
+          "answer_span_source_ids": [
+            "garden"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "Where is the overnight charging rack for handheld radios?",
+      "answer": "Bay Nine",
+      "source": "radios",
+      "variants": {
+        "Closed book": {
+          "answer": "sydney",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.0,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "Bay Nine",
+          "retrieved_ids": [
+            "radios"
+          ],
+          "answer_span_source_ids": [
+            "radios"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "Bay Nine",
+          "retrieved_ids": [
+            "radios"
+          ],
+          "answer_span_source_ids": [
+            "radios"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "Bay Nine",
+          "retrieved_ids": [
+            "radios",
+            "air",
+            "archive"
+          ],
+          "answer_span_source_ids": [
+            "radios"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    },
+    {
+      "question": "On what shelf are thermal gloves stored?",
+      "answer": "Shelf Indigo",
+      "source": "gloves",
+      "variants": {
+        "Closed book": {
+          "answer": "a shelf",
+          "retrieved_ids": [],
+          "answer_span_source_ids": [],
+          "exact_match": false,
+          "rouge_l_f1": 0.5,
+          "gold_source_hit": null
+        },
+        "BM25 top 1": {
+          "answer": "Shelf Indigo",
+          "retrieved_ids": [
+            "gloves"
+          ],
+          "answer_span_source_ids": [
+            "gloves"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "BM25 top 3": {
+          "answer": "Shelf Indigo",
+          "retrieved_ids": [
+            "gloves"
+          ],
+          "answer_span_source_ids": [
+            "gloves"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        },
+        "Dense top 3": {
+          "answer": "Shelf Indigo",
+          "retrieved_ids": [
+            "gloves",
+            "radios",
+            "pump"
+          ],
+          "answer_span_source_ids": [
+            "gloves"
+          ],
+          "exact_match": true,
+          "rouge_l_f1": 1.0,
+          "gold_source_hit": true
+        }
+      }
+    }
+  ]
+}

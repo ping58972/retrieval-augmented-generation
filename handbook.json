@@ -1,0 +1,30 @@
+{
+  "documents": {
+    "keys": "Key collection. The cabinet code for replacement locker keys is Cedar 47. Returning a lost key closes the open service ticket.",
+    "courier": "Courier pickup. The outgoing parcel collection cutoff is 4:20 PM. The dispatch desk holds late packages for the next route.",
+    "lift": "Freight lift. The maximum weight for the service elevator is 760 kilograms. Record large deliveries at the receiving desk.",
+    "pump": "Water pump parts. The replacement gasket for the intake pump is model Riva 32. The parts cabinet is beside the utility sink.",
+    "archive": "Archive inventory. The retention period for completed workshop sign-in sheets is 18 months. Store sealed paper in numbered folders.",
+    "bench": "Shared soldering bench. The reservation limit for the electronics bench is 90 minutes. Clean the soldering iron at the end of each booking.",
+    "garden": "Garden access. The weekend opening time for the rooftop garden is 7:40 AM. Guests must close the gate behind them.",
+    "radios": "Two-way radio charging. The overnight charging rack is in Bay Nine. Put each handset in a numbered slot.",
+    "gloves": "Stockroom supplies. Thermal gloves are stored on Shelf Indigo. Each pair has a bin label and a matching size tag.",
+    "courier-return": "Inbound parcel returns. The return courier stops at 1:10 PM. Route labels for returned parcels use green tape.",
+    "bench-wood": "Carpentry workbench. Book the woodworking bench for up to 45 minutes. Returning the clamps ends your reservation.",
+    "archive-audio": "Archive recording inventory. Completed audio interview files may be retained for 28 months. Add the retention date to the inventory.",
+    "garden-pump": "Rooftop garden irrigation. The replacement timer for the rooftop pump is model Verna 12. Irrigation inspections happen after garden opening.",
+    "lockers": "Laptop locker access. Pick up new laptop locker cards from the library counter. Passcodes for laptops expire every 60 days.",
+    "air": "Air filter service. The east ventilation filter is model Lark 16. Keep unused filters in sealed wrapping."
+  },
+  "questions": [
+    {"question": "What is the cabinet code for replacement locker keys?", "answer": "Cedar 47", "source": "keys"},
+    {"question": "What is the outgoing parcel collection cutoff?", "answer": "4:20 PM", "source": "courier"},
+    {"question": "What is the freight elevator maximum weight?", "answer": "760 kilograms", "source": "lift"},
+    {"question": "Which gasket model replaces the intake pump seal?", "answer": "Riva 32", "source": "pump"},
+    {"question": "How long are completed workshop sign-in sheets kept?", "answer": "18 months", "source": "archive"},
+    {"question": "What is the reservation limit for the electronics bench?", "answer": "90 minutes", "source": "bench"},
+    {"question": "What time does the rooftop garden open on weekends?", "answer": "7:40 AM", "source": "garden"},
+    {"question": "Where is the overnight charging rack for handheld radios?", "answer": "Bay Nine", "source": "radios"},
+    {"question": "On what shelf are thermal gloves stored?", "answer": "Shelf Indigo", "source": "gloves"}
+  ]
+}
